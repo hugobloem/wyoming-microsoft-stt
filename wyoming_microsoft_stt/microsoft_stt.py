@@ -17,7 +17,8 @@ class MicrosoftSTT:
 
         self._stream: speechsdk.audio.PushAudioInputStream | None = None
         self._speech_recognizer: speechsdk.SpeechRecognizer | None = None
-        self._results: speechsdk.SpeechRecognitionResult | None = None
+        # Text of every segment recognized in the current transcription.
+        self._results: list[str] = []
 
         try:
             # Initialize the speech configuration with the provided subscription key and region
@@ -59,6 +60,7 @@ class MicrosoftSTT:
         )
 
         self.recognition_done = False
+        self._results = []
 
         def session_stopped_cb(evt):
             """Signal to stop continuous recognition upon receiving an event `evt`."""
@@ -83,7 +85,13 @@ class MicrosoftSTT:
 
         def recognized(event: speechsdk.SpeechRecognitionEventArgs):
             _LOGGER.debug(f"{event.result}")
-            self._results = event.result
+            # Continuous recognition emits one result per segment and splits
+            # the speech at every pause, so keep them all, not just the last.
+            if (
+                event.result.reason == speechsdk.ResultReason.RecognizedSpeech
+                and event.result.text
+            ):
+                self._results.append(event.result.text)
 
         self._speech_recognizer.recognized.connect(recognized)
         self._speech_recognizer.start_continuous_recognition_async()
@@ -113,11 +121,11 @@ class MicrosoftSTT:
 
             _LOGGER.debug(f"Transcription stopped, result: {out}")
 
-            if self._results is None:
+            if not self._results:
                 _LOGGER.debug("No results from transcription.")
                 return ""
 
-            return self._results.text
+            return " ".join(self._results)
 
         except Exception as e:
             _LOGGER.error(f"Failed to transcribe audio: {e}")
