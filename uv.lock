@@ -13,18 +13,18 @@ wheels = [
 
 [[package]]
 name = "azure-cognitiveservices-speech"
-version = "1.53.0"
+version = "1.53.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "azure-core" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6f/89/719c9cdf25311701baf08053c2ecdf194d88ec4528c181554ca710aa6422/azure_cognitiveservices_speech-1.53.0-py3-none-macosx_10_14_x86_64.whl", hash = "sha256:2029c00d762ed519d98dd806d3f0817d27051857ca79156611a33b5efeaab66f", size = 3287354, upload-time = "2026-10-21T23:29:55.147Z" },
-    { url = "https://files.pythonhosted.org/packages/29/a1/ada3f0b5000ac5aac27d96e2cb61c652aa3f95a5fa0710efee9677c3fc55/azure_cognitiveservices_speech-1.53.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:3535d1b4de4ce9f04119c2f5dfdc63bb88276ce446ed28a7ec6e4185426c34a5", size = 3086332, upload-time = "2026-10-21T23:29:57.018Z" },
-    { url = "https://files.pythonhosted.org/packages/f8/87/6ff9d036dff70f25494d63d90760ce8cd302cb4d4c99472d7beeb3ee4f29/azure_cognitiveservices_speech-1.53.0-py3-none-manylinux1_x86_64.whl", hash = "sha256:e41a909b3480f6e12337c96f3f8cc6c8ea18cf263fee500158e49fd7b5eaa65c", size = 2692182, upload-time = "2026-10-21T23:29:58.925Z" },
-    { url = "https://files.pythonhosted.org/packages/aa/8e/671f25453e14fc8dd45cd8bdf15dde7605a4852ccea4a62fa83ec6d80789/azure_cognitiveservices_speech-1.53.0-py3-none-manylinux2014_aarch64.whl", hash = "sha256:688badb3efbb7d424aba67996225adf8762be32bbeb1e27dda87fdbd26b192de", size = 2653091, upload-time = "2026-10-21T23:30:00.359Z" },
-    { url = "https://files.pythonhosted.org/packages/d9/db/0ddbf3a6ef8e15e140855e2c7cdb5053e6ac4ffc34d2a521b673a2dcc7b9/azure_cognitiveservices_speech-1.53.0-py3-none-win_amd64.whl", hash = "sha256:30c9d87c6cd0b895848a29bf1789d4ab8b64021bdd909a36482b8a9aa1292c8f", size = 2415128, upload-time = "2026-10-21T23:30:01.83Z" },
-    { url = "https://files.pythonhosted.org/packages/1e/ef/b3a0b3f183b2841d81d4d17fadbabf73c8415a825083518cb725430ed495/azure_cognitiveservices_speech-1.53.0-py3-none-win_arm64.whl", hash = "sha256:dfaecb0c1a102b180536350b241f46055c156a88d45e79e823003128d99ca256", size = 2248064, upload-time = "2026-10-21T23:30:03.206Z" },
+    { url = "https://files.pythonhosted.org/packages/36/36/9c8fb137d557757e064a58a963cc9ffb646520513e85d706acc2e5faee78/azure_cognitiveservices_speech-1.53.2-py3-none-macosx_10_14_x86_64.whl", hash = "sha256:d2c54be1c79a897343013e381bdd7025b0b2a7d7502a1bce5d8c957f45424092", size = 3286785, upload-time = "2026-12-18T23:19:24.394Z" },
+    { url = "https://files.pythonhosted.org/packages/e2/6e/b4edf5beca6c87df5b962f40bb1aaf3fd57b9674d67c55a464555b5c3f80/azure_cognitiveservices_speech-1.53.2-py3-none-macosx_11_0_arm64.whl", hash = "sha256:f7f713da21a4098a38a9d98b5e2ccf23a05720f3b3e763877c1407d3ecd30ea0", size = 3085819, upload-time = "2026-12-18T23:19:26.679Z" },
+    { url = "https://files.pythonhosted.org/packages/44/03/23bc0faa0babbb730c47f653eb3f3a824c0808fdc2a2afe91bb59858f941/azure_cognitiveservices_speech-1.53.2-py3-none-manylinux1_x86_64.whl", hash = "sha256:db3aef790e556adb3227d33e32d0b86893d245e55787a5d811f91ef3475cf4be", size = 2691878, upload-time = "2026-12-18T23:19:28.569Z" },
+    { url = "https://files.pythonhosted.org/packages/72/d7/47e8dd0fab0ae66746ce9cc9acbb3af35af02f8899060142b981ede034ff/azure_cognitiveservices_speech-1.53.2-py3-none-manylinux2014_aarch64.whl", hash = "sha256:1397c3fe9754c985e64f3aa0c6f6f184545dedb149f2714a6e4820adddf90fd1", size = 2652880, upload-time = "2026-12-18T23:19:30.705Z" },
+    { url = "https://files.pythonhosted.org/packages/18/97/cd8462e6e8fb4fd7bf025117e14255000f78834562b2a650c1f0e159b56b/azure_cognitiveservices_speech-1.53.2-py3-none-win_amd64.whl", hash = "sha256:4ecc6827c0ec4231eb0f24f1fd2daa68ac40bb78d01cb970fbb0bbd6ee46519a", size = 2490467, upload-time = "2026-12-18T23:19:32.639Z" },
+    { url = "https://files.pythonhosted.org/packages/54/3a/9e485d225613beacce4431609e02da7e53c9f9ccec454125abadf8fefa09/azure_cognitiveservices_speech-1.53.2-py3-none-win_arm64.whl", hash = "sha256:fa0ff4ace908e45434eee9a9ce77161ebd30078ec95f49ff453e2e625896b427", size = 2317713, upload-time = "2026-12-18T23:19:34.595Z" },
 ]
 
 [[package]]
